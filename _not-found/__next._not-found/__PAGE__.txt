@@ -1,19 +1,19 @@
 2:"$Sreact.fragment"
-3:I[6830,[],""]
-4:I[5636,[],""]
-9:I[6327,[],"OutletBoundary"]
+3:I[9703,[],""]
+4:I[4507,[],""]
+9:I[6366,[],"OutletBoundary"]
 a:"$Sreact.suspense"
 d:"ViewportBoundary"
-e:I[6327,[],"$d"]
+e:I[6366,[],"$d"]
 f:"MetadataBoundary"
-10:I[6327,[],"$f"]
-11:I[7670,[],"IconMark"]
+10:I[6366,[],"$f"]
+11:I[5499,[],"IconMark"]
 6:X
 6:C
 7:X
 8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap prose","children":[["$","h1",null,{"children":"That trail ends here."}],["$","p",null,{"children":"The page could not be found."}],["$","a",null,{"href":"/","children":"Return to Aetheria Online"}]]}],null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":"$@c","v":null,"s":"$7"}}]]
 1:[["children",{"s":"_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Le",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":[["$","link","0",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","1",{"rel":"icon","href":"/logo.svg"}],["$","link","2",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png"}],["$","$L11","3",{}]]}]}],null]}],null]}],"p":"$@12","v":null,"s":"$7"}},"a":"$@13","u":"$@14","b":"vtzN12wfzaX-g19uowxJm"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Le",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":[["$","link","0",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","1",{"rel":"icon","href":"/logo.svg"}],["$","link","2",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png"}],["$","$L11","3",{}]]}]}],null]}],null]}],"p":"$@12","v":null,"s":"$7"}},"a":"$@13","u":"$@14","b":"WB18N1ehF5jE46HSmjQXF"}
 b:null
 14:true
 7:300
